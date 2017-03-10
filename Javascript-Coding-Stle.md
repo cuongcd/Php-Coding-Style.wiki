@@ -1,4 +1,4 @@
-# Bộ quy tắc này được viết dựa trên "Eslint5":http://eslint.org/docs/rules/.
+# Bộ quy tắc này được viết dựa trên Eslint5 :http://eslint.org/docs/rules/.
 
 ## Các tham số 0, 1, 2 dùng để config tool ESlint.
 
