@@ -2,7 +2,9 @@
 
 ## Unit Test in PHP
 
-Đầu tiên, cần cài đặt PHPUnit để viết và chạy Unit Test. Xem hướng dẫn cài đặt tại [[How to use UnitTest in Monipla]].
+Đầu tiên, cần cài đặt PHPUnit để viết và chạy Unit Test. Xem hướng dẫn cài đặt tại
+##### https://phpunit.de/index.html
+##### http://tech.basicinc.jp/php/2013/08/18/php_composer/
 
 Các nguyên tắc khi viết test với PHPUnit:
 
