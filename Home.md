@@ -16,7 +16,7 @@ Bộ quy tắc này dựa trên và mở rộng từ "PSR&#45;1":http://www.php-
 
 Code phải tuân theo &quot;coding style guide&quot; "PSR&#45;1":http://www.php-fig.org/psr/psr-1/.
 
-### (#files). 1.2 Files
+### 1.2 Files
 
 Mọi PHP files phải dùng Unix LF (linefeed) line ending.
 
@@ -24,7 +24,7 @@ Mọi PHP files phải kết thúc bằng một dòng trống.
 
 Trong một file chỉ bao gồm code PHP thì không được viết tag đóng @?>@.
 
-### (#lines). 1.3. Lines
+### 1.3. Lines
 
 Không có hard limit về độ dài của một dòng.
 
@@ -38,17 +38,17 @@ Dòng trống có thể được thêm vào để code có thể được dễ �
 
 Không được phép có quá một statement trên một dòng.
 
-### (#canh-lề---indenting). 1.4. Canh lề &#45; Indenting
+### 1.4. Canh lề &#45; Indenting
 
 Code không dùng tab, mà phải sử dụng 4 dấu cách làm indent. Chú ý, không nên sửa theo chuẩn này đối với những file cũ của người khác code.
 
-### (#keywords-và-truefalsenull). 1.5. Keywords và True/False/Null
+### 1.5. Keywords và True/False/Null
 
 Những "keywords":http://php.net/manual/en/reserved.keywords.php của PHP phải được viết thường. (không viết hoa)
 
 Những constants của PHP là @true@, @false@, và @null@ cũng cần phải viết thường.
 
-## (#khai-báo-namespace-và-use). 2. Khai báo Namespace và Use
+## 2. Khai báo Namespace và Use
 
 Cần phải có một dòng trắng phía sau khai báo @namespace@.
 
@@ -72,11 +72,11 @@ use OtherVendor\OtherPackage\BazClass;
 
 </code></pre>
 
-## (#classes-properties-và-methods). 3. Classes, Properties, và Methods
+## 3. Classes, Properties, và Methods
 
 Dấu mở ngoặc phải được viết cùng dòng với phần khai báo. Dấu đóng ngoặc phải được viết ở dòng sau của phần body.
 
-### (#extends-và-implements). 3.1. Extends và Implements
+### 3.1. Extends và Implements
 
 Từ khoá @extends@ và @implements@ phải được viết cùng dòng với tên class.
 
@@ -111,7 +111,7 @@ class ClassName extends ParentClass implements
 }
 </code></pre>
 
-## (#properties). 3.2. Properties
+## 3.2. Properties
 
 Tính Visibility phải được khai báo ở mọi properties.
 
@@ -132,7 +132,7 @@ class ClassName {
 }
 </code></pre>
 
-### (#methods). 3.3. Methods
+### 3.3. Methods
 
 Tên Method phải được viết dưới dạng @camelCase@. Tham khảo cách viết camelCase tại "camelCase":https://en.wikipedia.org/wiki/CamelCase.
 
@@ -244,7 +244,7 @@ class Foo {
 }
 </code></pre>
 
-### (#control-structures). 4. Control Structures
+### 4. Control Structures
 
 Những quy tắc chung khi viết Control Structures bao gồm:
 
@@ -257,7 +257,7 @@ Những quy tắc chung khi viết Control Structures bao gồm:
 
 Phần thân của mỗi structure phải được đặt trong dấu đóng mở ngoặc kép.
 
-### (#if-elseif-else). 4.1. @if@, @elseif@, @else@
+### 4.1. @if@, @elseif@, @else@
 
 Một @if@ structure được viết như sau. Hãy chú ý đến vị trí của dấu ngoặc tròn, khoảng trắng, dấu ngoặc nhọn. @else@ và @elseif@ được đặt trên cùng một dòng với dấu đóng ngoặc nhọn của phần body phía trước.
 
@@ -273,7 +273,7 @@ if ($expr1) {
 
 Từ khoá @elseif@ nên được dùng thay cho @else if@, để mọi control keywords chỉ là một từ đơn. Chú ý, tránh sử dụng cấu trúc if else lồng nhau quá nhiều.
 
-### (#switch-case). 4.2. @switch@, @case@
+### 4.2. @switch@, @case@
 
 Một @switch@ structure được viết như sau. Phần @case@ phải được indent một lần so với @switch@, và @break@ keyword (hay các keyword ngắt khác) phải được indent giống với phần thân của @case@. Phải có một comment kiểu như @// no break@ nếu phần thân của @case@ không trống, và được cố tình cho qua (không có break)
 
@@ -296,7 +296,7 @@ switch ($expr) {
 }
 </code></pre>
 
-### (#while-do-while). 4.3. @while@, @do while@
+### 4.3. @while@, @do while@
 
 Chú ý: Hạn chế sử dụng cấu trúc @do while@, sử dụng @while do@ hoặc làm cách khác nếu có thể.
 
@@ -316,7 +316,7 @@ do {
 } while ($expr);
 </code></pre>
 
-### (#for). 4.4. @for@
+### 4.4. @for@
 
 <pre><code class="php">
 for ($i = 0; $i < 10; $i++) {
@@ -344,7 +344,7 @@ try {
 }
 </code></pre>
 
-## (#closures). 5. Closures
+## 5. Closures
 
 Closures phải được định nghĩa mới một khoảng trắng phía sau keywork @function@, và một khoảng trắng ở phía trước cũng như phía sau của keywork @use@.
 
@@ -436,7 +436,7 @@ $foo->bar(
 );
 </code></pre>
 
-## (#một-số-quy-tắc-khác). 6. Một số quy tắc khác
+## 6. Một số quy tắc khác
 
 * Sử dụng @.@ thay cho @/@ để phân cách đường dẫn.
 
