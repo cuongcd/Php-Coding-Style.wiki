@@ -2,7 +2,7 @@
 
 ## Các tham số 0, 1, 2 dùng để config tool ESlint.
 
-####(#ý-nghĩa-của-các-tham-số). Ý nghĩa của các tham số:
+Ý nghĩa của các tham số:
 
 * *0*: _ignore_
 * *1*: _warning_
