@@ -465,7 +465,7 @@ Không được sử dụng hàm @debugger@.
 }
 </code></pre>
 
-h3(#no-dupe-keys-2). no&#45;dupe&#45;keys: 2
+####  no&#45;dupe&#45;keys: 2
 
 Các key không được lặp lại.
 
@@ -580,7 +580,7 @@ switch (a) {
 }
 </code></pre>
 
-h3(#no-empty-character-class-1). no&#45;empty&#45;character&#45;class: 1
+#### no&#45;empty&#45;character&#45;class: 1
 
 Không được để trống @character classes@ trong @regular expression@.
 
@@ -600,7 +600,7 @@ Không được để trống @character classes@ trong @regular expression@.
 'abcdefg'.match(/^abc[a-z]/); // ['abcd']
 </code></pre>
 
-h3(#no-empty-2). no&#45;empty: 2
+#### no&#45;empty: 2
 
 Không được có @block@ rỗng. &#42; *_incorrect_*
 
@@ -831,7 +831,7 @@ var re = new RegExp('foo   bar');
 var re = new RegExp('foo {3}bar');
 </code></pre>
 
-h3(#no-sparse-arrays-2). no&#45;sparse&#45;arrays: 2
+#### no&#45;sparse&#45;arrays: 2
 
 Không được để thừa các dấu phẩy trong mảng.
 &#42; *_incorrect_*
@@ -909,7 +909,7 @@ switch (foo) {
 }
 </code></pre>
 
-h3(#use-isnan-2). use&#45;isnan: 2
+#### use&#45;isnan: 2
 
 Sử dụng hàm @isNaN@ thay cho @NaN@.
 &#42; *_incorrect_*
@@ -1041,7 +1041,7 @@ var [x, ...y] = z;
 var [,,x,] = z;
 </code></pre>
 
-h3(#block-spacing-2). block&#45;spacing: 2
+#### block&#45;spacing: 2
 
 Nếu các @block@ chỉ có 1 dòng thì phải có khoảng trắng sau dấu mở ngoặc và trước dấu đóng ngoặc.
 
@@ -1422,7 +1422,7 @@ return x + y;
 
 Không nên để nhiều dòng trống.
 
-h3(#no-nested-ternary-2). no&#45;nested&#45;ternary: 2
+#### no&#45;nested&#45;ternary: 2
 
 Không được sử dụng toán tử 3 ngôi lồng nhau. Nên sử dụng @if else@ để thay thế.
 
@@ -1443,7 +1443,7 @@ var thing;
 if (foo) { thing = bar; } else if (baz === qux) { thing = quxx; } else { thing = foobar; } 
 </code></pre>
 
-h3(#no-new-object-1). no&#45;new&#45;object: 1
+#### no&#45;new&#45;object: 1
 
 Tránh sử dụng @Object@ constructor.
 
@@ -1460,7 +1460,7 @@ var myObject = {};
 </code></pre>
 
 
-h3(#no-spaced-func-1). no&#45;spaced&#45;func: 1
+#### no&#45;spaced&#45;func: 1
 
 Không được có khoảng trắng giữa tên hàm và dấu mở ngoặc lúc gọi hàm.
 
@@ -1581,7 +1581,7 @@ foo .bar() .baz()
 
 foo. bar(). baz() </code></pre>
 
-h3(#object-curly-spacing-2). object&#45;curly&#45;spacing: 2
+#### object&#45;curly&#45;spacing: 2
 
 Không được khoảng trắng sau dấu mở ngoặc hoặc trước dấu đóng ngoặc trong các câu lệnh @import@, @export@, @array@, @object@.
 
@@ -2566,7 +2566,7 @@ setInterval(function() {
 
 Không sử dụng @this@ không hợp lệ. Tham khảo "tại đây":http://eslint.org/docs/rules/no-invalid-this
 
-h3(#no-iterator-1). no&#45;iterator: 1
+#### no&#45;iterator: 1
 
 Không nên sử dụng @__iterator__@ property.
 
@@ -2760,7 +2760,7 @@ var arr = [1, 2];
 a ? b: c
 </code></pre>
 
-h3(#no-multi-str-2). no&#45;multi&#45;str: 2
+#### no&#45;multi&#45;str: 2
 
 Không được có @multiline string@. Việc này thường xảy ra khi có kí tự @\@ trước khi xuống dòng.
 
@@ -2927,7 +2927,7 @@ Không được sử dụng @script url@ kiểu @javascript:@
 <pre><code class="javascript"> location.href = 'javascript:void(0)';
 </code></pre>
 
-h3(#no-self-compare-2). no&#45;self&#45;compare: 2
+#### no&#45;self&#45;compare: 2
 
 Không được tự so sánh một biến với chính nó.
 
@@ -3043,7 +3043,7 @@ let foo = function() {
 
 Không được có các biểu thức không được sử dụng. Tham khảo "tại đây":http://eslint.org/docs/rules/no-unused-expressions.
 
-h3(#no-unused-labels-1). no&#45;unused&#45;labels: 1
+#### no&#45;unused&#45;labels: 1
 
 Không nên có các @label@ không được sử dụng.
 
@@ -3147,7 +3147,7 @@ var num = parseInt('071', 8);
 var num = parseFloat(someValue);
 </code></pre>
 
-h3(#wrap-iife-2). wrap&#45;iife: 2
+#### wrap&#45;iife: 2
 
 Biểu thức function phải có đóng mở ngoặc.
 
