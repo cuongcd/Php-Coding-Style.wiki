@@ -37,7 +37,6 @@ class RemoteConnect
 Nếu chúng ta test chức năng này để tạo một request đến remote server, thì test của chúng ta sẽ như sau:
 
 <pre><code class="php">
-<?php
 
 require_once('RemoteConnect.php');
 
@@ -54,7 +53,6 @@ class RemoteConnectTest extends PHPUnit_Framework_TestCase
         $this->assertTrue($connObj->connectToServer($serverName) !== false);
     }
 }
-?>
 </code></pre>
 
 *Giải thích:* 
@@ -102,7 +100,6 @@ Theo mặc định, PHPUnit được cấu hình để chạy một tập các b
 Ví dụ, nếu chúng ta muốn lấy lại một đối tượng từ một method (như method returnSampleObject) và muốn xem nó có phải đối tượng của một class đặc biệt hay không
 
 <pre><code class="php">
-<?php
 
 function testIsRightObject() {
     $connObj = new RemoteConnect();
@@ -110,7 +107,6 @@ function testIsRightObject() {
     $this->assertType('remoteConnect', $returnedObject);
 }
 
-?>
 </code></pre>
 
 *One test, one assertion*
@@ -120,7 +116,6 @@ Với mỗi test, chỉ có thể có một check hay một assertion.
 Tuy nhiên một số developers nghĩ rằng điều này có thể làm lãng phí không gian test. Sau đây là một ví dụ:
 
 <pre><code class="php">
-<?php
 
 public function testIsMyString(){
     $string = “Mostly Harmless”;
@@ -128,7 +123,6 @@ public function testIsMyString(){
     $this->assertContains(“42”,$string);
 }
 
-?>
 </code></pre>
 
 Ví dụ testIsMyString đang test hai điều khác nhau. Đầu tiên, nó kiểm tra xem chuỗi là noempty (độ dài lớn hơn 0), và sau đó kiểm tra xem chuỗi có chứa số "42." Ngay lập tức, bạn có thể thấy nó sẽ trở nên phức tạp: nếu là chuỗi thì test sẽ thất bại, ví dụ "fortytwo". Nhưng bạn cũng sẽ thấy lỗi tương tự như vậy nếu chuỗi rỗng, và nó sẽ gây ra một lỗi hoàn toàn khác. Kết quả "fail" có thể dễ gây nhầm lẫn và bối rối so với kết quả thực sự nó đưa ra.
