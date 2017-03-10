@@ -153,7 +153,7 @@ class ClassName {
 }
 </code></pre>
 
-### (#method-arguments). 3.4. Method Arguments
+### 3.4. Method Arguments
 
 Trong danh sách argument (đối số) thì không được có khoảng trắng trước mỗi dấu phẩy, và phải có một khoảng trắng sau mỗi dấu phẩy.
 
@@ -189,7 +189,7 @@ class ClassName {
 }
 </code></pre>
 
-### (#abstract-final-và-static). 3.5. @abstract@, @final@, và @static@
+### 3.5. @abstract@, @final@, và @static@
 
 Khi được sử dụng, @abstract@ và @final@ phải được đặt trước phần khai báo visibility.
 
@@ -210,7 +210,7 @@ abstract class ClassName {
 }
 </code></pre>
 
-### (#gọi-method-và-function). 3.6. Gọi Method và Function
+### 3.6. Gọi Method và Function
 
 Khi gọi một method hay một function, không được phép có khoảng trắng giữa tên của method hay function và dấu mở ngoặc tròn. Không được phép có khoảng trắng sau dấu mở ngoặc tròn. Và không được phép có khoảng trắng trước dấu đóng ngoặc tròn. Trong danh sách argument, không được phép có khoảng trắng trước mỗi dấu phẩy, và phải có một khoảng trắng sau mỗi dấu phẩy.
 
@@ -230,7 +230,7 @@ $foo->bar(
 );
 </code></pre>
 
-### (#constant). 3.7. Constant
+### 3.7. Constant
 
 Constants của class phải được viết hoa toàn bộ và sử dụng gạch dưới ngăn cách giữa các từ. Ví dụ:
 
@@ -332,7 +332,7 @@ foreach ($iterable as $key => $value) {
 }
 </code></pre>
 
-### (#try-catch). 4.6. @try@, @catch@
+### 4.6. @try@, @catch@
 
 <pre><code class="php">
 try {
