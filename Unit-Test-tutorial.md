@@ -16,7 +16,6 @@ Các nguyên tắc khi viết test với PHPUnit:
 Ví dụ, cần viết test cho class RemoteConnect.php như dưới đây.
 
 <pre><code class="php">
-<?php
 class RemoteConnect
 {
     public function connectToServer($serverName=null)
@@ -33,7 +32,6 @@ class RemoteConnect
         return $this;
     }
 }
-?>
 </code></pre>
 
 Nếu chúng ta test chức năng này để tạo một request đến remote server, thì test của chúng ta sẽ như sau:
