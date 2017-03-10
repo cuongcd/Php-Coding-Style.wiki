@@ -4,6 +4,12 @@ Welcome to the Php-Coding-Style wiki!
 Bộ quy tắc này dựa trên và mở rộng từ "PSR&#45;1":http://www.php-fig.org/psr/psr-1/, basic coding standard
 
 
+"Khái quát"
+"Namespace và Use"
+"Classes, Properties, Methods"
+"Control Structures"
+"Closures"
+"Một số quy tắc khác"
 ## (#khai-quat). 1. Khái quát
 
 ### (#basic-coding-standard). 1.1 Basic Coding Standard
